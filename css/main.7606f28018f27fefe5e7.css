@@ -1,0 +1,52 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #1e1e2f;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+h1 {
+  color: #f0e68c;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 0 #8b4513;
+}
+
+.game-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  max-width: 600px;
+  width: 100%;
+  padding: 20px;
+  background: #3e2723;
+  border-radius: 20px;
+  box-shadow: 0 10px 0 #2d1a11;
+}
+
+.cell {
+  aspect-ratio: 1 / 1;
+  background: #a1887f;
+  border-radius: 12px;
+  box-shadow: inset 0 4px 6px rgba(0,0,0,0.3), 0 4px 0 #4e342e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.goblin {
+  width: 80%;
+  height: 80%;
+  object-fit: contain;
+  filter: drop-shadow(2px 4px 4px rgba(0,0,0,0.5));
+  pointer-events: none;
+}
+
